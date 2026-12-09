@@ -9,6 +9,8 @@ platforms:
   amd64:
   arm64:
   armhf:
+  ppc64el:
+  s390x:
   riscv64:
 
 package-repositories:
